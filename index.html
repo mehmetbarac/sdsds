@@ -1,586 +1,1281 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html><head>
-  <title>EPICS - Experimental Physics and Industrial Control System</title>
-  <meta http-equiv='Content-type' content='text/html;charset=iso-8859-1'>
-  <meta name='description' content='EPICS - Experimental Physics and Industrial Control System'>
-  <meta name='keywords' content='EPICS,software,process control,scientific software'>
-  <link rel='stylesheet' href='https://epics.anl.gov/epics.css' type='text/css'>
-  <link rel='shortcut icon' type='image/x-icon' href='/favicon.ico'>
-  <link rel='icon' type='image/png' href='/icon.png'>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Loyola Department of Computer Science</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" as="style" href="https://newsroom.cs.luc.edu/assets/built/screen.css?v=FnB2fxM57KctsQub" />
+    <link rel="preload" as="script" href="https://newsroom.cs.luc.edu/assets/built/casper.js?v=Wk5PDoc8JwHVIPbN" />
+
+    <link rel="stylesheet" type="text/css" href="https://newsroom.cs.luc.edu/assets/built/screen.css?v=FnB2fxM57KctsQub" />
+
+    <meta name="description" content="Thoughts, stories and ideas from Loyola University Chicago&#x27;s Department of Computer Science.">
+    <link rel="icon" href="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/2023/12/favicon-1.ico" type="image/x-icon">
+    <link rel="canonical" href="https://newsroom.cs.luc.edu/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <link rel="next" href="https://newsroom.cs.luc.edu/page/2/">
+    
+    <meta property="og:site_name" content="Loyola Department of Computer Science">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Loyola Department of Computer Science">
+    <meta property="og:description" content="Thoughts, stories and ideas from Loyola University Chicago&#x27;s Department of Computer Science.">
+    <meta property="og:url" content="https://newsroom.cs.luc.edu/">
+    <meta property="og:image" content="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/2023/12/1702394490191-3.jpg">
+    <meta property="article:publisher" content="https://www.facebook.com/LoyolaChicagoCS/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Loyola Department of Computer Science">
+    <meta name="twitter:description" content="Thoughts, stories and ideas from Loyola University Chicago&#x27;s Department of Computer Science.">
+    <meta name="twitter:url" content="https://newsroom.cs.luc.edu/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/2023/12/1702394490191-2.jpg">
+    <meta name="twitter:site" content="@LoyolaChicagoCS">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="533">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Loyola Department of Computer Science",
+        "url": "https://newsroom.cs.luc.edu/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/2023/12/favicon-1.ico",
+            "width": 16,
+            "height": 16
+        }
+    },
+    "url": "https://newsroom.cs.luc.edu/",
+    "name": "Loyola Department of Computer Science",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1200/2021/12/Untitled-design.png",
+        "width": 1200,
+        "height": 350
+    },
+    "mainEntityOfPage": "https://newsroom.cs.luc.edu/",
+    "description": "Thoughts, stories and ideas from Loyola University Chicago's Department of Computer Science."
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.81">
+    <link rel="alternate" type="application/rss+xml" title="Loyola Department of Computer Science" href="https://newsroom.cs.luc.edu/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://newsroom.cs.luc.edu/" data-key="91a7f21fb67eed2a88302b0179" data-api="https://loyola-university-chicago-cs.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="91a7f21fb67eed2a88302b0179" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://loyola-university-chicago-cs.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://newsroom.cs.luc.edu/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#922247;}</style>
+
 </head>
-<body bgcolor='#FFFFFF'>
-<a href="http://www.anl.gov/privacy-security-notice">Security/Privacy Notice</a>
-  <br><table class='page' width='100%' cellspacing='0' border='0'>
-<tr>
+<body class="home-template is-head-left-logo has-cover">
+<div class="viewport">
 
-<td class='sidebar' width='10%'>
-<a href='https://epics.anl.gov/index.php'>
-<img src='https://epics.anl.gov/icons/logo101.gif' alt='EPICS Home' align='left' width='101' height='101' border='0'></a>
-</td>
-<td class='main'>
-<a href='https://epics-controls.org/'><img src='https://epics.anl.gov/icons/EPICS_BB_Logo-192x192.png' align='left' border='0' alt='EPICS Controls' width='115' height='115'></a>
-<a href='https://www.anl.gov/'><img src='https://epics.anl.gov/icons/ANL_H_White.png' align='right' border='0' alt='Argonne National Laboratory' width='250' height='115'></a>
-<h1 align='center'>
-Experimental Physics and <br>Industrial Control System</h1>
-</td></tr>
+    <header id="gh-head" class="gh-head outer">
+        <div class="gh-head-inner inner">
+            <div class="gh-head-brand">
+                <a class="gh-head-logo no-image" href="https://newsroom.cs.luc.edu">
+                        Loyola Department of Computer Science
+                </a>
+                <button class="gh-search gh-icon-btn" aria-label="Search this site" data-ghost-search><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>
+                <button class="gh-burger" aria-label="Main Menu"></button>
+            </div>
 
-<tr>
-<td class='sidebar' valign='top'>
-<!-- BEGIN DO NOT INDEX -->
-<ul id='navlist'>
-<li class='spacer'></li>
-<li><a href='https://epics.anl.gov/index.php' title="EPICS Home at Argonne">Home</a></li>
-<li><a href='https://epics.anl.gov/news.php' title="Recent news">News</a></li>
-<li><a href='https://epics.anl.gov/about.php' title="What is EPICS anyway?">About</a></li>
-<li><a href='https://epics.anl.gov/mail.php' title="Information about our mailing lists">Talk</a></li>
-<li><a href='https://epics.anl.gov/base/index.php' title="The core EPICS software for both IOCs and Host tools">Base</a></li>
-<li><a href='https://epics.anl.gov/modules/index.php' title="Optional support code for IOCs - drivers etc.">Modules</a></li>
-<li><a href='https://epics.anl.gov/extensions/index.php' title="Tools to monitor and control IOCs">Extensions</a></li>
-<li><a href='https://epics.anl.gov/distributions/index.php' title="Code collections from base, modules, extensions &amp; elsewhere">Distributions</a></li>
-<li><a href='https://epics.anl.gov/download/index.php' title="Software downloads">Download</a></li>
-<li><a href='https://epics.anl.gov/docs/index.php' title="Text not related to a specific release or package">Documents</a></li>
-<li><a href='https://epics.anl.gov/links.php' title="Related web-sites">Links</a></li>
-<li><a href='https://epics.anl.gov/license/index.php' title="EPICS Software Licensing">Licensing</a></li>
-<li class='spacer'></li>
+            <nav class="gh-head-menu">
+                <ul class="nav">
+    <li class="nav-home nav-current"><a href="https://newsroom.cs.luc.edu/">Home</a></li>
+    <li class="nav-about"><a href="https://newsroom.cs.luc.edu/about/">About</a></li>
+    <li class="nav-contact"><a href="https://newsroom.cs.luc.edu/contact/">Contact</a></li>
+    <li class="nav-website"><a href="https://www.luc.edu/cs/">Website</a></li>
 </ul>
-<!-- END DO NOT INDEX -->
-<div style="margin-right:4px; background-color:white; padding: 2px">
-<script type="text/javascript">
-  (function() {
-    var cx = '003086597913211534924:ozknyhgdys4';
-    var gcse = document.createElement('script');
-    gcse.type = 'text/javascript';
-    gcse.async = true;
-    gcse.src = 'https://cse.google.com/cse.js?cx=' + cx;
-    var s = document.getElementsByTagName('script')[0];
-    s.parentNode.insertBefore(gcse, s);
-  })();
-</script>
-<gcse:searchbox-only></gcse:searchbox-only>
+
+            </nav>
+
+            <div class="gh-head-actions">
+                    <button class="gh-search gh-icon-btn" aria-label="Search this site" data-ghost-search><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>
+                    <div class="gh-head-members">
+                                <a class="gh-head-link" href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-head-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                    </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="site-content">
+        
+<div class="site-header-content outer">
+
+            <img class="site-header-cover"
+                srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2021/12/Untitled-design.png 300w,,,"
+                        https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2021/12/Untitled-design.png 600w
+                        https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2021/12/Untitled-design.png 1000w
+                        https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2021/12/Untitled-design.png 2000w
+                sizes="100vw"
+                src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2021/12/Untitled-design.png"
+                alt="Loyola Department of Computer Science"
+                fetchpriority="high"
+                loading="eager"
+            />
+
+        <div class="site-header-inner inner">
+                    <h1 class="site-title">Loyola Department of Computer Science</h1>
+                <p class="site-description">Thoughts, stories and ideas from Loyola University Chicago&#x27;s Department of Computer Science.</p>
+        </div>
+
 </div>
-<br>
-<div style="margin-right:4px; background-color:white; padding: 2px">
-<form method="post" action="https://epics.anl.gov/tech-talk/search.php">
-<table align="center" bgcolor="#FFFFFF" cellspacing="0" border="0">
-<tr><th align="center"><small>Search&nbsp;Tech-talk</small></th></tr>
-<tr><td><input type="text" name="query" size="15" value=""></td></tr>
-</table>
-</form>
+
+<main id="site-main" class="site-main outer">
+<div class="inner posts">
+
+    <div class="post-feed">
+            
+<article class="post-card post featured post-card-large">
+
+    <a class="post-card-image-link" href="/chan-tin-comments-on-recent-outages/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/11/Eric-Chan-Tin-Photo.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/11/Eric-Chan-Tin-Photo.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/11/Eric-Chan-Tin-Photo.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/11/Eric-Chan-Tin-Photo.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/11/Eric-Chan-Tin-Photo.jpg"
+            alt="Chan-Tin Comments on Recent Outages"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/chan-tin-comments-on-recent-outages/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Chan-Tin Comments on Recent Outages
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Dr. Eric Chan-Tin, Director of Loyola&#39;s Center for Cybersecurity, discusses the recent outages affecting Apple, Chase, the FAA, and Microsoft in a FOX 32 Chicago interview. Watch the segment to hear his expert insights.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-11-23">23 Nov 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-grants dynamic">
+
+    <a class="post-card-image-link" href="/interdisciplinary-research-funded-2/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/11/Dr.Scholl-Foundation-Logo.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/11/Dr.Scholl-Foundation-Logo.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/11/Dr.Scholl-Foundation-Logo.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/11/Dr.Scholl-Foundation-Logo.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/11/Dr.Scholl-Foundation-Logo.png"
+            alt="Interdisciplinary Research Funded"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/interdisciplinary-research-funded-2/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Grants</span>
+                </div>
+                <h2 class="post-card-title">
+                    Interdisciplinary Research Funded
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University has received a $56,000 grant from the Dr. Scholl Foundation to study how people detect deepfakes on social media. The interdisciplinary project will advance deepfake detection research while creating hands-on opportunities for undergraduate and graduate students.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-11-16">16 Nov 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations dynamic">
+
+    <a class="post-card-image-link" href="/argonne-national-laboratory-researcher-visits-loyola-to-discuss-explainable-ai/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/11/20261106_121108.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/11/20261106_121108.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/11/20261106_121108.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/11/20261106_121108.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/11/20261106_121108.jpg"
+            alt="Argonne National Laboratory Researcher Visits Loyola to Discuss Explainable AI"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/argonne-national-laboratory-researcher-visits-loyola-to-discuss-explainable-ai/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                </div>
+                <h2 class="post-card-title">
+                    Argonne National Laboratory Researcher Visits Loyola to Discuss Explainable AI
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago&#39;s Department of Computer Science welcomed Dr. Shilpika S, an Assistant Computer Scientist at Argonne National Laboratory, on November 6 as part of its Fall 2026 Seminar Series.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-11-06">06 Nov 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/loyola-at-und-cyberhawks-finals/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/10/Image--5---1-.jpeg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Image--5---1-.jpeg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/10/Image--5---1-.jpeg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/10/Image--5---1-.jpeg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Image--5---1-.jpeg"
+            alt="Loyola at UND CyberHawks Finals"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-at-und-cyberhawks-finals/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    Loyola at UND CyberHawks Finals
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago competed at the 6th IEEE Cyber Awareness &amp; Research Symposium (CARS), where the Loyola CyBlers team placed 27th in the UND CyberHawks National CTF Competition. Congratulations to Joe Montroy, Dalton Goodwin, Isabella Alongi, and Ellie Martin! Go Ramblers!</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-10-30">30 Oct 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/wicys-x-wics-career-launch-recap/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/10/Career-Launch-Recap.pdf.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Career-Launch-Recap.pdf.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/10/Career-Launch-Recap.pdf.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/10/Career-Launch-Recap.pdf.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Career-Launch-Recap.pdf.png"
+            alt="WiCyS x WiCS Career Launch Recap"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/wicys-x-wics-career-launch-recap/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    WiCyS x WiCS Career Launch Recap
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Career Launch, hosted by WiCyS and WiCS, brought students and alumni together for an evening of networking, mentorship, and career insights. Thanks to our alumni, Loyola Computer Science, Career Services, AWS, and all who attended for making the event a success!</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-10-27">27 Oct 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-general">
+
+    <a class="post-card-image-link" href="/mvcc-visits-loyola-cyberramblers/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/10/Loyola-Logo.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Loyola-Logo.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/10/Loyola-Logo.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/10/Loyola-Logo.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Loyola-Logo.png"
+            alt="MVCC visits Loyola CyberRamblers"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/mvcc-visits-loyola-cyberramblers/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">General</span>
+                </div>
+                <h2 class="post-card-title">
+                    MVCC visits Loyola CyberRamblers
+                </h2>
+            </header>
+                <div class="post-card-excerpt">On October 12, Loyola’s CyberRamblers welcomed Stan Kostka from Moraine Valley Community College for a discussion on cybersecurity, AI, government careers, and the soft skills needed to succeed in the field.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-10-27">27 Oct 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success featured">
+
+    <a class="post-card-image-link" href="/loyola-seniors-take-fourth-place-at-pfizer-hackathon-with-ai-powered-clinical-trial-platform/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/10/Image--1-.jpeg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Image--1-.jpeg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/10/Image--1-.jpeg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/10/Image--1-.jpeg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Image--1-.jpeg"
+            alt="Loyola Seniors Take Fourth Place at Pfizer Hackathon with AI-Powered Clinical Trial Platform"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-seniors-take-fourth-place-at-pfizer-hackathon-with-ai-powered-clinical-trial-platform/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Loyola Seniors Take Fourth Place at Pfizer Hackathon with AI-Powered Clinical Trial Platform
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Two Loyola seniors—one studying Computer Science, the other Neuroscience—united by a shared passion for AI, developed Ribbon, an AI-powered platform that connects patients with clinical trials, earning fourth place in Pfizer&#39;s national technology hackathon.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-10-27">27 Oct 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/tech-research-mixer-by-wicys/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/10/WiCyS-Tech-Mixer--1-.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/WiCyS-Tech-Mixer--1-.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/10/WiCyS-Tech-Mixer--1-.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/10/WiCyS-Tech-Mixer--1-.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/WiCyS-Tech-Mixer--1-.png"
+            alt="Tech Research Mixer by WiCyS"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/tech-research-mixer-by-wicys/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    Tech Research Mixer by WiCyS
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Tech Research Mixer, hosted by the WiCyS Loyola Student Chapter, connected students with researchers and professionals who shared insights on research opportunities, career advice, and emerging technology.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-10-11">11 Oct 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/motorola-solutions-foundation-cybersecurity-experiential-scholarship-awardees-2/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/10/Motorola-Solutions-Collage-2.0.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Motorola-Solutions-Collage-2.0.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/10/Motorola-Solutions-Collage-2.0.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/10/Motorola-Solutions-Collage-2.0.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/10/Motorola-Solutions-Collage-2.0.png"
+            alt="Motorola Solutions Foundation Cybersecurity Experiential Scholarship Awardees"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/motorola-solutions-foundation-cybersecurity-experiential-scholarship-awardees-2/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    Motorola Solutions Foundation Cybersecurity Experiential Scholarship Awardees
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago is thrilled to have received a $30,000 grant from the Motorola Solutions Foundation, the philanthropic arm of Motorola Solutions. Through this grant, six undergraduate students have been awarded the opportunity to participate in the Loyola Cybersecurity Experiential Program</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-10-11">11 Oct 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations tag-student-success">
+
+    <a class="post-card-image-link" href="/cisa-at-loyola/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/09/CISA-at-Loyola.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/CISA-at-Loyola.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/09/CISA-at-Loyola.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/09/CISA-at-Loyola.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/CISA-at-Loyola.jpg"
+            alt="CISA at Loyola"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/cisa-at-loyola/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                </div>
+                <h2 class="post-card-title">
+                    CISA at Loyola
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Cybersecurity advisors from CISA visited Loyola University Chicago on September 21 to discuss cybersecurity careers, public sector opportunities, and the agency’s mission to protect critical infrastructure and strengthen the nation’s cyber resilience.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-09-25">25 Sep 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-faculty-success featured">
+
+    <a class="post-card-image-link" href="/computer-science-faculty-receive-2026-duminuco-award-for-assessment-leadership/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/09/Screenshot-2026-09-23-at-8.07.05---PM.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/Screenshot-2026-09-23-at-8.07.05---PM.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/09/Screenshot-2026-09-23-at-8.07.05---PM.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/09/Screenshot-2026-09-23-at-8.07.05---PM.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/Screenshot-2026-09-23-at-8.07.05---PM.png"
+            alt="Computer Science Faculty Receive 2026 Duminuco Award for Assessment Leadership"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/computer-science-faculty-receive-2026-duminuco-award-for-assessment-leadership/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Faculty Success</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Computer Science Faculty Receive 2026 Duminuco Award for Assessment Leadership
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Prof. Moreira and Prof. Ennaoui were honored for their collaborative work in assessing and fostering the learning of Computer Science students.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-09-25">25 Sep 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-faculty-success featured">
+
+    <a class="post-card-image-link" href="/dr-dligach-receives-nih-nida-funding-to-develop-ai-tools-for-substance-use-disorder-treatment/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/09/nih-logo.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/nih-logo.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/09/nih-logo.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/09/nih-logo.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/nih-logo.png"
+            alt="Dr. Dligach Receives NIH/NIDA Funding to Develop AI Tools for Substance Use Disorder Treatment"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/dr-dligach-receives-nih-nida-funding-to-develop-ai-tools-for-substance-use-disorder-treatment/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Faculty Success</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Dr. Dligach Receives NIH/NIDA Funding to Develop AI Tools for Substance Use Disorder Treatment
+                </h2>
+            </header>
+                <div class="post-card-excerpt">r. Dligach Receives NIH/NIDA Funding to Develop AI Tools for Substance Use Disorder Treatment</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-09-25">25 Sep 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/und-cyberhawks-ctf-qualifiers-2026/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/09/oahLY1azu6JcTgonHnuMON7MdWRd4OUyfAOIcrFu.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/oahLY1azu6JcTgonHnuMON7MdWRd4OUyfAOIcrFu.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/09/oahLY1azu6JcTgonHnuMON7MdWRd4OUyfAOIcrFu.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/09/oahLY1azu6JcTgonHnuMON7MdWRd4OUyfAOIcrFu.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/oahLY1azu6JcTgonHnuMON7MdWRd4OUyfAOIcrFu.jpg"
+            alt="UND CyberHawks CTF Qualifiers 2026"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/und-cyberhawks-ctf-qualifiers-2026/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    UND CyberHawks CTF Qualifiers 2026
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago qualified both teams for the UND CyberHawks CTF Finals in North Dakota! Out of 217 teams, &quot;chmod 7968&quot; placed 30th and &quot;Loyola Cy&#39;blers&quot; placed 73rd. Congrats to all who competed and represented Loyola.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-09-16">16 Sep 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/new-cyberramblers-cohort-announced/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/09/CyberRamblers-photo-collage.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/CyberRamblers-photo-collage.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/09/CyberRamblers-photo-collage.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/09/CyberRamblers-photo-collage.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/CyberRamblers-photo-collage.jpg"
+            alt="New CyberRamblers Cohort Announced"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/new-cyberramblers-cohort-announced/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    New CyberRamblers Cohort Announced
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago has selected Dorsa Valipourkarimi, Isabella Alongi, Ellie Martin, and Michael Guerrero for its 2026-2028 CyberRamblers cohort. The federally funded program supports students pursuing public-sector cybersecurity careers through scholarships and training.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-09-04">04 Sep 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-general featured">
+
+    <a class="post-card-image-link" href="/computer-science-and-cybersecurity-welcome-week/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/09/Cybersecurity-Welcome-Week-Event-Flyer--1-.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/Cybersecurity-Welcome-Week-Event-Flyer--1-.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/09/Cybersecurity-Welcome-Week-Event-Flyer--1-.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/09/Cybersecurity-Welcome-Week-Event-Flyer--1-.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/09/Cybersecurity-Welcome-Week-Event-Flyer--1-.jpg"
+            alt="Computer Science and Cybersecurity Welcome Week"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/computer-science-and-cybersecurity-welcome-week/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">General</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Computer Science and Cybersecurity Welcome Week
+                </h2>
+            </header>
+                <div class="post-card-excerpt">During Loyola University Chicago’s Welcome Week, incoming students connected through cybersecurity and computer science events. “Food and Network” introduced campus opportunities and student organizations.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-09-04">04 Sep 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/motorola-solutions-foundation-award/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/08/foundationlogo.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/08/foundationlogo.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/08/foundationlogo.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/08/foundationlogo.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/08/foundationlogo.png"
+            alt="Motorola Solutions Foundation Award"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/motorola-solutions-foundation-award/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    Motorola Solutions Foundation Award
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Thanks to a $35,000 grant from the Motorola Solutions Foundation, Loyola University Chicago will provide up to seven undergraduate students with hands-on cybersecurity training and real-world experience to help launch their careers in the field.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-08-27">27 Aug 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations">
+
+    <a class="post-card-image-link" href="/presentation-at-ieee-silicon-valley-cybersecurity-conference-2026/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/07/1782241658509.jpeg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/07/1782241658509.jpeg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/07/1782241658509.jpeg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/07/1782241658509.jpeg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/07/1782241658509.jpeg"
+            alt="Presentation at IEEE Silicon Valley Cybersecurity Conference 2026"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/presentation-at-ieee-silicon-valley-cybersecurity-conference-2026/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                </div>
+                <h2 class="post-card-title">
+                    Presentation at IEEE Silicon Valley Cybersecurity Conference 2026
+                </h2>
+            </header>
+                <div class="post-card-excerpt">The Cybersecurity lab, led by Dr. Chan-Tin, presented their latest peer-reviewed research, &quot;Evaluating Website Fingerprinting Resistance Under VPN Tunneling.&quot;</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-08-03">03 Aug 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations tag-student-success">
+
+    <a class="post-card-image-link" href="/loyola-cs-undergraudate-students-present-at-usre-2026/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/06/USRE-Collage-2.0--2-.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/06/USRE-Collage-2.0--2-.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/06/USRE-Collage-2.0--2-.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/06/USRE-Collage-2.0--2-.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/06/USRE-Collage-2.0--2-.jpg"
+            alt="Loyola CS Undergraudate Students Present at USRE 2026"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-cs-undergraudate-students-present-at-usre-2026/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                </div>
+                <h2 class="post-card-title">
+                    Loyola CS Undergraudate Students Present at USRE 2026
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola CS Undergraudate Students Present at USRE 2026</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-06-24">24 Jun 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations tag-student-success">
+
+    <a class="post-card-image-link" href="/loyola-university-chicago-at-cyber-recon-2026/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/06/RECon-Images.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/06/RECon-Images.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/06/RECon-Images.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/06/RECon-Images.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/06/RECon-Images.png"
+            alt="Loyola University Chicago at Cyber RECon 2026"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-university-chicago-at-cyber-recon-2026/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                </div>
+                <h2 class="post-card-title">
+                    Loyola University Chicago at Cyber RECon 2026
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago was one of 19 universities which participated in the fifth annual Cyber Research and Education Conference (Cyber RECon) on April 2026.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-06-24">24 Jun 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-student-success">
+
+    <a class="post-card-image-link" href="/national-cyber-league-spring-2026-season/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/06/National-Cyber-League-----Institute-of_--1-.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/06/National-Cyber-League-----Institute-of_--1-.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/06/National-Cyber-League-----Institute-of_--1-.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/06/National-Cyber-League-----Institute-of_--1-.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/06/National-Cyber-League-----Institute-of_--1-.png"
+            alt="National Cyber League Spring 2026 Season"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/national-cyber-league-spring-2026-season/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Student Success</span>
+                </div>
+                <h2 class="post-card-title">
+                    National Cyber League Spring 2026 Season
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago placed 37th in the Central region in the Spring 2026 NCL, with nearly 30 students competing. Areej led Individual rankings, and team The Banjos (Edwin &amp; Ayra) ranked 217th. Go Ramblers!</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-06-15">15 Jun 2026</time>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations tag-student-success featured">
+
+    <a class="post-card-image-link" href="/bullyblocker-research-team-highlights-cross-platform-cyberbullying-research-at-icwsm-2026/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/05/icwsm-2026-logo-1.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/icwsm-2026-logo-1.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/05/icwsm-2026-logo-1.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/05/icwsm-2026-logo-1.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/icwsm-2026-logo-1.jpg"
+            alt="BullyBlocker Research Team Highlights Cross-Platform Cyberbullying Research at ICWSM 2026"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/bullyblocker-research-team-highlights-cross-platform-cyberbullying-research-at-icwsm-2026/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    BullyBlocker Research Team Highlights Cross-Platform Cyberbullying Research at ICWSM 2026
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Members of the BullyBlocker research group presented two major studies showcasing advanced methodologies in network science and dynamic artificial intelligence to address cyberbullying across different digital spaces.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-06-01">01 Jun 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations tag-faculty-success">
+
+    <a class="post-card-image-link" href="/poster-and-talk-at-cae-symposium/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/05/Screenshot-2026-05-01-at-11.38.25--1-.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/Screenshot-2026-05-01-at-11.38.25--1-.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/05/Screenshot-2026-05-01-at-11.38.25--1-.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/05/Screenshot-2026-05-01-at-11.38.25--1-.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/Screenshot-2026-05-01-at-11.38.25--1-.png"
+            alt="Poster and Talk at CAE Symposium"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/poster-and-talk-at-cae-symposium/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                </div>
+                <h2 class="post-card-title">
+                    Poster and Talk at CAE Symposium
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago participated in the CAE Symposium (April 28–30, Pittsburgh) with both a talk and a poster. The poster by Laila Hamda, Aslihan Altindal, and Dr. Eric Chan-Tin drew strong interest, while a peer-reviewed paper by Abuhamad et al. was also presented.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-05-28">28 May 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-general">
+
+    <a class="post-card-image-link" href="/loyola-students-present-innovative-research-at-ures-2026-2/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/05/NYCTE-Center.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/NYCTE-Center.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/05/NYCTE-Center.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/05/NYCTE-Center.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/NYCTE-Center.png"
+            alt="Virtual Cybersecurity Career Challenge"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-students-present-innovative-research-at-ures-2026-2/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">General</span>
+                </div>
+                <h2 class="post-card-title">
+                    Virtual Cybersecurity Career Challenge
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Joe Molley, Aliyah Montes de Oca, and Alexa Solorzano competed in the Spring 2026 Virtual Cybersecurity Career Challenge (VCCC), building secure networks and business plans while gaining hands-on experience and connecting with cybersecurity professionals.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-05-15">15 May 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-general tag-faculty-success featured">
+
+    <a class="post-card-image-link" href="/loyola-earns-national-cyber-defense-re-designation-through-2030/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/05/Screenshot-2026-04-29-at-19.07.32.png 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/Screenshot-2026-04-29-at-19.07.32.png 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/05/Screenshot-2026-04-29-at-19.07.32.png 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/05/Screenshot-2026-04-29-at-19.07.32.png 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/Screenshot-2026-04-29-at-19.07.32.png"
+            alt="Loyola Earns National Cyber Defense Re-Designation Through 2030"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-earns-national-cyber-defense-re-designation-through-2030/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">General</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Loyola Earns National Cyber Defense Re-Designation Through 2030
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Loyola University Chicago has been re-designated as a National Center of Academic Excellence in Cyber Defense through 2030, reaffirming the strength of its cybersecurity program and its continued commitment to meeting rigorous national standards.</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-05-15">15 May 2026</time>
+                <span class="post-card-meta-length">1 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+            
+<article class="post-card post tag-presentations tag-faculty-success tag-student-success featured">
+
+    <a class="post-card-image-link" href="/loyola-cs-students-and-researchers-present-at-gcasr-2026/">
+
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w300/2026/05/13th.jpg 300w,,,"
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/13th.jpg 600w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w1000/2026/05/13th.jpg 1000w
+                    https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w2000/2026/05/13th.jpg 2000w
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/b2/d5/b2d5b75b-ef38-479c-94cf-73faf3dbd328/content/images/size/w600/2026/05/13th.jpg"
+            alt="Loyola CS Students and Researchers Present at GCASR 2026"
+            loading="lazy"
+        />
+
+
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/loyola-cs-students-and-researchers-present-at-gcasr-2026/">
+            <header class="post-card-header">
+                <div class="post-card-tags">
+                        <span class="post-card-primary-tag">Presentations</span>
+                        <span class="post-card-featured"><svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.49365 4.58752C3.53115 6.03752 2.74365 7.70002 2.74365 9.25002C2.74365 10.6424 3.29678 11.9778 4.28134 12.9623C5.26591 13.9469 6.60127 14.5 7.99365 14.5C9.38604 14.5 10.7214 13.9469 11.706 12.9623C12.6905 11.9778 13.2437 10.6424 13.2437 9.25002C13.2437 6.00002 10.9937 3.50002 9.16865 1.68127L6.99365 6.25002L4.49365 4.58752Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> Featured</span>
+                </div>
+                <h2 class="post-card-title">
+                    Loyola CS Students and Researchers Present at GCASR 2026
+                </h2>
+            </header>
+                <div class="post-card-excerpt">Students, faculty, and researchers from Loyola University Chicago’s Department of Computer Science participated in the Greater Chicago Area Systems Research Workshop (GCASR 2026)</div>
+        </a>
+
+        <footer class="post-card-meta">
+            <time class="post-card-meta-date" datetime="2026-05-12">12 May 2026</time>
+                <span class="post-card-meta-length">2 min read</span>
+        </footer>
+
+    </div>
+
+</article>
+    </div>
+
+    <nav class="pagination">
+    <span class="page-number">Page 1 of 7</span>
+        <a class="older-posts" href="/page/2/">Older Posts <span aria-hidden="true">&rarr;</span></a>
+</nav>
+
+
 </div>
-<td class='main'>
+</main>
 
-<h2>
-EPICS Home at Argonne</h2>
+    </div>
 
-<p>
-<b><acronym title="Experimental Physics and Industrial Control System">
-EPICS</acronym></b> is a set of Open Source software tools, libraries and
-applications developed collaboratively and used worldwide to create distributed
-soft real-time control systems for scientific instruments such as particle
-accelerators, telescopes and other large scientific experiments.</p>
+    <footer class="site-footer outer">
+        <div class="inner">
+            <section class="copyright"><a href="https://newsroom.cs.luc.edu">Loyola Department of Computer Science</a> &copy; 2026</section>
+            <div class="site-footer-center">
+                <div class="site-footer-social-links">
+                        <a href="https://x.com/LoyolaChicagoCS" target="_blank" rel="noopener" aria-label="X">
+<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M18.2439 2.25H21.5519L14.3249 10.51L22.8269 21.75H16.1699L10.9559 14.933L4.98991 21.75H1.67991L9.40991 12.915L1.25391 2.25H8.07991L12.7929 8.481L18.2439 2.25ZM17.0829 19.77H18.9159L7.08391 4.126H5.11691L17.0829 19.77Z" fill="currentColor"/>
+</svg>                        </a>
+                        <a href="https://www.facebook.com/LoyolaChicagoCS/" target="_blank" rel="noopener" aria-label="Facebook">
+<svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path d="M23.9981 11.9991C23.9981 5.37216 18.626 0 11.9991 0C5.37216 0 0 5.37216 0 11.9991C0 17.9882 4.38789 22.9522 10.1242 23.8524V15.4676H7.07758V11.9991H10.1242V9.35553C10.1242 6.34826 11.9156 4.68714 14.6564 4.68714C15.9692 4.68714 17.3424 4.92149 17.3424 4.92149V7.87439H15.8294C14.3388 7.87439 13.8739 8.79933 13.8739 9.74824V11.9991H17.2018L16.6698 15.4676H13.8739V23.8524C19.6103 22.9522 23.9981 17.9882 23.9981 11.9991Z"/></svg>                        </a>
+                </div>
+                <nav class="site-footer-nav">
+                    
+                </nav>
+            </div>
+            <div class="gh-powered-by"><a href="https://ghost.org/" target="_blank" rel="noopener">Powered by Ghost</a></div>
+        </div>
+    </footer>
 
-<p>
-The <a href="https://epics-controls.org">EPICS-Controls website</a> is a
-community-run site which is slowly taking over as the primary home page for
-the EPICS Collaboration. This site will continue to exist at APS (and will
-provide the mailing list archives for the forseeable future) but it may
-transition to hosting more specialized and Argonne-specific materials.</p>
+</div>
 
-<p>
-The best place to start looking for documentation about EPICS is now the
-<a href="https://docs.epics-controls.org/en/latest/">EPICS Documentation
-website</a>, although for some specific information it will point to external
-web-servers provided by the projects that maintain the software.</p>
 
-<h3>
-Sitemap</h3>
+<script src="https://newsroom.cs.luc.edu/assets/built/casper.js?v=Wk5PDoc8JwHVIPbN" defer></script>
 
-<!-- BEGIN DO NOT INDEX -->
-<ul>
-<li>
-<a href='https://epics.anl.gov/index.php'>
-Home</a>: EPICS Home at Argonne
 
-<ul>
-<li>
-<a href='https://epics-controls.org'>
-EPICS Controls site</a>: EPICS Community Home Page
-</li>
-<li>
-<a href='https://docs.epics-controls.org/en/latest/'>
-EPICS Documentation site</a>: EPICS Documentation website
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/news.php'>
-News</a>: Recent news
 
-<ul>
-<li>
-<a href='https://epics.anl.gov/meetings.php'>
-Meetings</a>: Collaboration meeting details
-
-<ul>
-<li>
-<a href='https://indico.ihep.ac.cn/event/29513'>
-2026-11</a>: Fall 2026 EPICS Collaboration Meeting, 2-6 November 2026 in Dongguan, hosted by the China Spallation Neutron Source (CSNS)
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/meetings/codeathon.php'>
-Codeathons</a>: EPICS developer hackathons
-
-<ul>
-<li>
-<a href=''>
-2026-10</a>: EPICS Codeathon/Documentathon at Brookhaven National Laboratory
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/about.php'>
-About</a>: What is EPICS anyway?
-
-<ul>
-<li>
-<a href='https://epics-controls.org/governance/'>
-Council</a>: The EPICS Council - project governance
-</li>
-<li>
-<a href='https://epics.anl.gov/contacts.php'>
-Contacts</a>: Who's who, and how to contact them
-</li>
-<li>
-<a href='https://epics.anl.gov/neat.php'>
-10 Things ...</a>: Ten Really Neat Things About EPICS
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/mail.php'>
-Talk</a>: Information about our mailing lists
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/tech-talk/index.php'>
-Tech-Talk</a>: The main mailing list, our online support channel
-
-<ul>
-<li>
-<a href='https://mailman.aps.anl.gov/mailman/listinfo/tech-talk'>
-Mailman</a>: Subscribing to the list
-</li>
-<li>
-<a href='https://epics.anl.gov/tech-talk/search.php'>
-Search</a>: Search the tech-talk archives
-</li>
-<li>
-<a href='https://epics.anl.gov/tech-talk/2026/index.php'>
-2026</a>: Browse tech-talk messages from 2026
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/core-talk/index.php'>
-Core-talk</a>: Discussions between Base developers
-
-<ul>
-<li>
-<a href='https://mailman.aps.anl.gov/mailman/listinfo/core-talk'>
-Mailman</a>: Subscribing to the list
-</li>
-<li>
-<a href='https://epics.anl.gov/core-talk/search.php'>
-Search</a>: Search the core-talk archives
-</li>
-<li>
-<a href='https://epics.anl.gov/core-talk/2026/index.php'>
-2026</a>: Browse core-talk messages from 2026
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/qti-talk/index.php'>
-QTi-talk</a>: Discussions about the QT Initiative (closed)
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/qti-talk/search.php'>
-Search</a>: Search the qti-talk archives
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/hw-talk/index.php'>
-Hw-talk</a>: Hardware collaboration mailing list (closed)
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/hw-talk/search.php'>
-Search</a>: Search the hw-talk archives
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/base/index.php'>
-Base</a>: The core EPICS software for both IOCs and Host tools
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/download/base/index.php'>
-Downloads</a>: EPICS Base Downloads
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R7-0/index.php'>
-EPICS 7.0</a>: Active release series
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/base/R7-0/11.php'>
-EPICS 7.0.11</a>: Latest release (7.0.11 on 2026-10-26)
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R7-0/10.php'>
-EPICS 7.0.10</a>: February 2026
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R7-0/9.php'>
-EPICS 7.0.9</a>: February 2025
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R7-0/8.php'>
-EPICS 7.0.8</a>: June 2027
-</li>
-<li>
-<a href='https://github.com/epics-base/epics-base/actions?query=branch%3a7.0'>
-GitHub Actions</a>: Build jobs on GitHub for 7.0 branch
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R3-16/index.php'>
-R3.16</a>: Closed series
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R3-15/index.php'>
-R3.15</a>: Older releases, deprecated
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/base/R3-15/9.php'>
-R3.15.9</a>: Last 3.15 release (3.15.9 on 2020-05-15)
-</li>
-<li>
-<a href='https://github.com/epics-base/epics-base/actions?query=branch%3a3.15'>
-GitHub Actions</a>: Build jobs on GitHub for 3.15 branch
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R3-14/index.php'>
-R3.14</a>: Closed, please upgrade!
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R3-13.php'>
-R3.13</a>: Frozen; VxWorks IOCs only
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R3-12.php'>
-R3.12</a>: Historic versions
-</li>
-<li>
-<a href='https://epics.anl.gov/base/R3-11.php'>
-R3.11</a>: Fossilized, no VCS history
-</li>
-<li>
-<a href='https://github.com/epics-base'>
-GitHub</a>: EPICS Base projects on GitHub
-
-<ul>
-<li>
-<a href='https://github.com/epics-base/epics-base'>
-EPICS Base</a>: Base C/C++ sources back to 3.13
-</li>
-<li>
-<a href='https://github.com/epics-base/epics-base/issues'>
-Base Issues</a>: Open and fixed bug reports
-</li>
-<li>
-<a href='https://github.com/epics-base/epics-base/pulls'>
-Base Pull Requests</a>: Work in progress
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/base/vxWorks6.php'>
-vxWorks 6.x</a>: Information about using vxWorks 6.x with EPICS
-</li>
-<li>
-<a href='https://epics.anl.gov/base/RTEMS.php'>
-RTEMS-4</a>: Information about running EPICS using RTEMS 4.x
-</li>
-<li>
-<a href='https://docs.epics-controls.org/projects/how-tos/en/latest/getting-started/installation-windows.html'>
-MS Windows</a>: Installation on Microsoft Windows
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/index.php'>
-Modules</a>: Optional support code for IOCs - drivers etc.
-
-<ul>
-<li>
-<a href='https://epics-controls.org/resources-and-support/modules/soft-support/'>
-Soft Support</a>: IOC software that isn't real I/O (now on epics-controls website)
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/bus.php'>
-H/W by Bus,</a>: Supported hardware list, sorted by Bus
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/manufacturer.php'>
-Manufacturer</a>: Supported hardware list, sorted by Module Manufacturer
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/contact.php'>
-Contact,</a>: Supported hardware list, sorted by Maintainer's name
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/link.php'>
-or Link</a>: Supported hardware list, sorted by Support Link name
-
-<ul>
-<li>
-<a href='https://epics-controls.org/resources-and-support/modules/hardware-support/form'>
-Add New</a>: New entries are now managed through the epics-controls website
-</li>
-</ul>
-</li>
-<li>
-<a href='https://github.com/epics-modules'>
-GitHub</a>: EPICS Modules projects on GitHub
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/common.php'>
-Common Modules</a>: Frequently used support modules
-</li>
-<li>
-<a href='https://epics.anl.gov/modules/aps.php'>
-APS Modules</a>: Support modules from the APS
-</li>
-<li>
-<a href='https://epics.anl.gov/download/modules/index.php'>
-Downloads</a>: IOC Support Module Downloads
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php'>
-Extensions</a>: Tools to monitor and control IOCs
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#Config_Files'>
-Config</a>: Extensions build system configuration
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#CA_Clients'>
-Clients</a>: Standalone Client programs
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#CA_Servers'>
-Servers</a>: Server tools
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#CA_Interfaces'>
-Interfaces</a>: Interfaces to other tools and languages
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#DB_Tools'>
-DCTs</a>: IOC Database Management Tools
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#Other'>
-Other</a>: Other Tools
-</li>
-<li>
-<a href='https://epics.anl.gov/extensions/index.php#Unsupported'>
-Unsupported</a>: Unsupported (orphaned) software
-</li>
-<li>
-<a href='https://epics.anl.gov/download/extensions/index.php'>
-Downloads</a>: Extension Downloads
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/distributions/index.php'>
-Distributions</a>: Code collections from base, modules, extensions &amp; elsewhere
-
-<ul>
-<li>
-<a href='/bcda/synApps/'>
-synApps</a>: Beamline support code packaged by BCDA
-</li>
-<li>
-<a href='http://epics.nsls2.bnl.gov/debian/'>
-Debian</a>: NSLS-II Controls Package Repository (BNL)
-</li>
-<li>
-<a href='http://www.iter.org/org/team/chd/cid/codac/coresystem'>
-ITER</a>: ITER CODAC Core System (ITER)
-</li>
-<li>
-<a href='http://physicsweb.creighton.edu/jiro/VirtualBox/'>
-Creighton</a>: Scientific Linux VMWare image with EPICS (Creighton)
-</li>
-<li>
-<a href='http://epics.sourceforge.net/maven2/'>
-Maven2</a>: Maven2 repository of Java libraries (SourceForge)
-</li>
-<li>
-<a href='https://epics.anl.gov/distributions/win32/index.php'>
-Windows</a>: Tools built for Microsoft Windows systems
-</li>
-<li>
-<a href='https://epics.anl.gov/TIS-4000/index.php'>
-TIS-4000</a>: Commercial SCADA software based on early version of EPICS
-</li>
-<li>
-<a href='https://epics.anl.gov/download/distributions/index.php'>
-Downloads</a>: Distrbution Downloads
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/download/index.php'>
-Download</a>: Software downloads
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/download/base/index.php'>
-Base</a>: EPICS Base
-</li>
-<li>
-<a href='https://epics.anl.gov/download/modules/index.php'>
-Modules</a>: IOC Support Modules
-</li>
-<li>
-<a href='https://epics.anl.gov/download/extensions/index.php'>
-Extensions</a>: Host applications
-</li>
-<li>
-<a href='https://epics.anl.gov/download/distributions/index.php'>
-Distributions</a>: Software collections
-</li>
-<li>
-<a href='https://epics.anl.gov/download/examples/index.php'>
-Examples</a>: Sample &amp; demo IOC Applications
-</li>
-<li>
-<a href='/viewvc'>
-Browse CVS</a>: ViewVC access to the EPICS repository
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/docs/index.php'>
-Documents</a>: Text not related to a specific release or package
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/docs/training.php'>
-Training</a>: Training materials
-
-<ul>
-<li>
-<a href='https://controlssoftware.sns.ornl.gov/training/2019_USPAS/'>
-USPAS 2019</a>: Materials from the 2019 USPAS course in Knoxville, TN
-</li>
-<li>
-<a href='https://epics.anl.gov/docs/APS2015.php'>
-APS 2015</a>: APS EPICS Training series, 2015 talks
-</li>
-<li>
-<a href='https://epics.anl.gov/docs/APS2014.php'>
-APS 2014</a>: APS EPICS Training series, 2014 talks
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/docs/general.php'>
-General</a>: General descriptions and overviews
-</li>
-<li>
-<a href='https://epics.anl.gov/docs/epics-logo.php'>
-Logo</a>: Graphics and use of the EPICS logo
-</li>
-<li>
-<a href='https://epics.anl.gov/docs/hardware.php'>
-Hardware</a>: Hardware support (old documents)
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/links.php'>
-Links</a>: Related web-sites
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/sites.php'>
-EPICS&nbsp;Users</a>: The main EPICS sites and companies
-</li>
-<li>
-<a href='https://epics.anl.gov/projects.php'>
-Projects</a>: A (fairly old) list of projects that were built with EPICS
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/license/index.php'>
-Licensing</a>: EPICS Software Licensing
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/license/open.php'>
-Open Source</a>: EPICS Open License text
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/license/grant.php'>
-Grant</a>: EPICS Grant of License text
-</li>
-</ul>
-</li>
-<li>
-<a href='https://epics.anl.gov/license/old.php'>
-Old Licenses</a>: Original EPICS copyright notice
-
-<ul>
-<li>
-<a href='https://epics.anl.gov/license/base.php'>
-Old Base</a>: Old EPICS Base License text
-</li>
-<li>
-<a href='https://epics.anl.gov/license/verify.php'>
-Verify</a>: Licensee verification no longer necessary
-</li>
-<li>
-<a href='https://epics.anl.gov/license/org.php'>
-Licensees</a>: Public list of Base licensees
-</li>
-<li>
-<a href='https://epics.anl.gov/license/country.php'>
-by Country</a>: List sorted by country
-</li>
-</ul>
-</li>
-</ul>
-</li>
+</body>
+</html>
